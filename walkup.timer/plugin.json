@@ -1,0 +1,67 @@
+{
+  "id": "walkup.timer",
+  "name": "计时器",
+  "author": "WalkUp",
+  "version": "1.0.0",
+  "api": 1,
+  "runtime": "js",
+  "refreshSeconds": 60,
+  "entry": "main.js",
+  "cover": "cover.png",
+  "owner": "status",
+  "capabilities": [
+    "settings",
+    "storage",
+    "timer",
+    "status.page",
+    "status.canvas",
+    "action",
+    "notice",
+    "island.pinned"
+  ],
+  "dataVersion": 1,
+  "permissions": {},
+  "navigationIcon": {
+    "path": "M12 3C7 3 3 7 3 12C3 17 7 21 12 21C17 21 21 17 21 12C21 7 17 3 12 3Z M12 7V12L15.5 14",
+    "background": "#4C7DF0"
+  },
+  "statusLayout": {
+    "components": [
+      { "type": "canvas" }
+    ],
+    "canvasFields": [
+      {
+        "key": "minutes",
+        "rect": [34, 204, 208, 22],
+        "placeholder": "请输入时间",
+        "action": "set"
+      }
+    ],
+    "style": { "surface": "plain" }
+  },
+  "settings": [
+    {
+      "key": "title",
+      "label": "计时器名称",
+      "type": "text",
+      "default": "计时器"
+    },
+    {
+      "key": "default_minutes",
+      "label": "默认时长",
+      "type": "number",
+      "default": "30",
+      "min": 1,
+      "max": 1440,
+      "step": 1,
+      "unit": "分"
+    },
+    {
+      "key": "sound",
+      "label": "到点播放提示音",
+      "type": "switch",
+      "default": "true"
+    }
+  ]
+}
+
